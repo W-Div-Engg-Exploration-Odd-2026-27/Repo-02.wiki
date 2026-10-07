@@ -17,3 +17,10 @@ The client needs a desk assistant robot that would assist with simple task,check
 
 
 
+
+![alt](url)
+<img width="1080" height="410" alt="WhatsApp Image 2026-10-07 at 5 57 30 PM" src="https://github.com/user-attachments/assets/185aa3d6-441b-430a-8c31-d17bc7d0ba84" />
+
+
+
+
